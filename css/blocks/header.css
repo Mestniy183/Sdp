@@ -1,90 +1,103 @@
 .header {
     padding-bottom: 34px;
 }
-.container {
-}
+
+.container {}
+
 .header__wrapper {
     display: flex;
     flex-direction: column;
+    gap: 32px;
 }
+
 .header__top {
     display: flex;
     justify-content: space-between;
     padding-top: 14px;
-    padding-bottom: 34px;
 }
+
 .header__top-link {
     font-weight: 400;
-font-size: 14px;
-line-height: 100%;
-color: #ff862f;
+    font-size: 14px;
+    line-height: 100%;
+    color: #ff862f;
+    display: flex;
+    align-items: center;
 }
+
 .header__top-list {
     display: flex;
     gap: 64px;
 }
+
 .header__top-item {
     font-weight: 400;
-font-size: 14px;
-line-height: 100%;
-color: #999;
+    font-size: 14px;
+    line-height: 100%;
+    color: #999;
 }
-.about__top-item-link {
-}
+
+.about__top-item-link {}
+
 .header__middle {
     display: flex;
     justify-content: space-between;
-    padding-top: 32px;
 }
-.header__middle-logo {
-}
+
+.header__middle-logo {}
+
 .header__middle-list {
     display: flex;
     gap: 91px;
 }
-.header__middle-item {
-}
-.header__middle-item-link {
-}
+
+.header__middle-item {}
+
+.header__middle-item-link {}
+
 .header__bottom {
-    padding-top: 32px;
     display: flex;
     justify-content: space-between;
+    gap: 120px;
 }
+
 .header__form {
     display: flex;
     align-items: center;
-    background: #f5f5f5;   
+    background: #f5f5f5;
     border-radius: 10px;
     padding: 8px 12px;
-    flex: 1;  
-    max-width: 450px;
-    margin-right: auto;               
+    flex: 1;
 }
+
 .header__input {
-     border: none;
+    border: none;
     outline: none;
     background: transparent;
-    padding-left: 10px;
+    padding: 0 10px;
     width: 100%;
     flex: 1;
 }
-.header__form-btn {
-}
+
+.header__form-btn {}
+
 .header__bottom-action {
     display: flex;
     gap: 32px;
 }
+
 .header__bottom-btn {
-    width: 14px;
-    height: 15px;
-    border-radius: 100%;
-    color: #FF862F ;
+   display: flex;
+   align-items: center;
 }
-.header__bottom-couner {
-    
+
+.header__bottom-counter {
+    padding: 2px 4px;
+    border-radius: 100%;
+background: #ff862f;
+ color: #fff;
     font-weight: 700;
-font-size: 10px;
-line-height: 100%;
-text-align: center;
+    font-size: 10px;
+    line-height: 100%;
+    text-align: center;
 }
