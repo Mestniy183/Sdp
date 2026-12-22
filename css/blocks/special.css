@@ -1,22 +1,113 @@
 .special {
+    padding: 70px 0;
+    
 }
-.container {
-}
+
+.container {}
+
 .special__title {
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 100%;
+    color: #333;
+    margin-bottom: 26px;
 }
+
 .special__list {
+    display: flex;
+    gap: 32px;
+    justify-content: space-between;
 }
+
 .special__item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 30px;
+    border-radius: 10px;
+    background: #f6f6f6;
+    position: relative;
 }
-.special__item-discount {
+
+.special__item:first-child, special__item:last-child  {
+max-width: 296px;
 }
+.special__item:nth-child(2) {
+    background-image: url(../../img/sofa-bg.png);
+background-repeat: no-repeat;
+background-position: bottom 30px right 30px;
+    flex: 1;
+    padding-top: 37x;
+}
+.special__item:nth-child(1) {
+    padding-top: 72px;
+}
+.special__item:nth-child(3) {
+    padding-top: 64px;
+}
+
 .special__item-img {
+    margin: 8px auto 16px;
 }
+
+
+.second {
+
+}
+
+.special__item-discount {
+    position: absolute;
+    top: 30px;
+    left: 0;
+    clip-path: polygon(0% 0%, 85% 0%, 100% 50%, 85% 100%, 0% 100%);
+    padding: 7px 29px 7px 19px;
+    font-weight: 700;
+    font-size: 14px;
+    text-align: center;
+    color: #fff;
+    background: #ff862f;
+    width: max-content;
+}
+
+.special__item-btn {
+    border: 2px solid #a65cf0;
+    border-radius: 10px;
+    padding: 19px 35px;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 100%;
+    text-align: center;
+    margin-top: auto;
+    color: #a65cf0;
+    
+}
+
 .special__item-title {
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 130%;
+    color: #333;
+    max-width: 225px;
+    margin-bottom: 23px;
 }
+
 .special__item-prices {
+    margin-bottom: 22px;
+    display: flex;
+    gap: 30px;
 }
+
 .special__item-price {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 130%;
+    color: #ff862f;
 }
+
 .special__item-price--gray {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 130%;
+    text-decoration: line-through;
+    color: #999;
 }
