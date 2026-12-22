@@ -67,3 +67,22 @@ button {
     clip: rect(0 0 0 0);
     overflow: hidden;
 }
+.card-button {
+     border: 2px solid #a65cf0;
+    border-radius: 10px;
+    padding: 19px 35px;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 100%;
+    text-align: center;
+    margin-top: auto;
+    color: #a65cf0;
+    align-self: flex-start;
+}
+.card-title {
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 130%;
+    color: #333;
+    max-width: 225px;
+}
