@@ -1,32 +1,33 @@
 .offer {
-    background-image: url( /img/offer/offer.jpg);
+    background-image: url(/img/offer/offer.jpg);
     background-repeat: no-repeat;
-padding: 150px 0;
-background-size: cover;
-padding-bottom: 70px;
+    padding: 150px 0;
+    background-size: cover;
 }
 
 .offer__title {
     font-weight: 900;
-font-size: 60px;
-line-height: 120%;
-color: #d5b986;
-margin-bottom: 49px;
-max-width: 508px;
+    font-size: 60px;
+    line-height: 120%;
+    color: #d5b986;
+    margin-bottom: 49px;
+    max-width: 508px;
 }
+
 .offer__title--white {
     font-family: "Open Sans", sans-serif;
-font-weight: 400;
-font-size: 48px;
-color: #fff;
+    font-weight: 400;
+    font-size: 48px;
+    color: #fff;
 }
+
 .offer__btn {
     border-radius: 10px;
-padding: 22px 47px;
-background: #a65cf0;
-font-weight: 700;
-font-size: 16px;
-line-height: 100%;
-text-align: center;
-color: #fff;
+    padding: 22px 47px;
+    background: #a65cf0;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    text-align: center;
+    color: #fff;
 }

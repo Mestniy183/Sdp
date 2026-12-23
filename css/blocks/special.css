@@ -1,9 +1,7 @@
 .special {
     padding: 70px 0;
-    
-}
 
-.container {}
+}
 
 .special__title {
     font-weight: 400;
@@ -29,30 +27,29 @@
     position: relative;
 }
 
-.special__item:first-child, special__item:last-child  {
-max-width: 296px;
+.special__item:first-child,
+.special__item:last-child {
+    max-width: 296px;
 }
+
 .special__item:nth-child(2) {
-    background-image: url(../../img/sofa-bg.png);
-background-repeat: no-repeat;
-background-position: bottom 30px right 30px;
+    background-image: url(../../img/special/sofa-bg.png);
+    background-repeat: no-repeat;
+    background-position: bottom 30px right 30px;
     flex: 1;
-    padding-top: 37x;
+    padding-top: 37px;
 }
+
 .special__item:nth-child(1) {
     padding-top: 72px;
 }
+
 .special__item:nth-child(3) {
     padding-top: 64px;
 }
 
 .special__item-img {
     margin: 8px auto 16px;
-}
-
-
-.second {
-
 }
 
 .special__item-discount {
