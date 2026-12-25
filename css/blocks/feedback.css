@@ -1,0 +1,70 @@
+.feedback {
+}
+.container {
+}
+.feedback__box {
+    display: flex;
+    gap: 32px;
+}
+.feedback__left {
+}
+.feedback__box-itle {
+    margin-bottom: 9px;
+    font-weight: 400;
+font-size: 32px;
+line-height: 100%;
+color: #333;
+}
+.feedback__text-box {
+    margin-bottom: 16px;
+    font-weight: 400;
+font-size: 14px;
+color: #666;
+}
+.feedback__form {
+    display: flex;
+    gap: 30px;
+    flex-direction: column;
+}
+.feedback__form-input {
+    border-radius: 10px;
+    background: #f6f6f6;
+    padding: 7px 0 7px 18px;
+    font-weight: 400;
+font-size: 16px;
+line-height: 250%;
+color: #999;
+}
+.feedback__form-btn {
+    border-radius: 10px;
+padding: 19px 35px;
+background: #a65cf0;
+font-weight: 600;
+font-size: 16px;
+line-height: 100%;
+text-align: center;
+color: #fff;
+}
+.feedback__form-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.feedback__form-checkbox {
+    width: 14px;
+    height: 14px;
+}
+.checkbox__text {
+    font-weight: 400;
+font-size: 14px;
+color: #333;
+}
+.checkbox__text--purple {
+    text-decoration: underline;
+text-decoration-skip-ink: none;
+color: #a65cf0;
+}
+.feedback__right {
+}
+.feedback__right-img {
+}
