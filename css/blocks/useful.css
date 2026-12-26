@@ -1,0 +1,52 @@
+.useful {
+    padding-bottom: 70px;
+}
+
+.useful__title {
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 100%;
+    color: #333;
+    margin-bottom: 26px;
+}
+
+.useful__list {
+    display: flex;
+    gap: 32px;
+}
+
+.useful__item {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.useful__item-description {
+    border-radius: 0 0 10px 10px;
+    background: #f6f6f6;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.useful__item-text {
+    font-weight: 400;
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 38px;
+}
+
+.useful__item-link {
+    border: 2px solid #a65cf0;
+    border-radius: 10px;
+    padding: 19px 35px;
+    display: inline-block;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 100%;
+    text-align: center;
+    color: #a65cf0;
+    margin-top: auto;
+    align-self: flex-start;
+}
