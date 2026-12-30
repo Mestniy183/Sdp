@@ -22,6 +22,25 @@
     gap: 20px;
 }
 
+.footer__social-link {
+    padding: 3px;
+}
+
+.footer__social-link:focus-visible,
+.footer__social-link:focus-visible svg path {
+    background: #c998fb;
+    fill: #fff;
+    outline: none;
+}
+
+.footer__social-link:hover svg path {
+    fill: #a65cf0;
+}
+
+.footer__social-link:active svg path {
+    fill: #7033ac;
+}
+
 .footer__list {
     display: flex;
     gap: 112px;
@@ -46,6 +65,20 @@
     font-size: 14px;
     line-height: 100%;
     color: #999;
+}
+
+.footer__item-link:focus-visible {
+    outline: none;
+    background: #ebd1ff;
+    color: #7033ac;
+}
+
+.footer__item-link:hover {
+    color: #a65cf0;
+}
+
+.footer__item-link:active {
+    color: #7033ac;
 }
 
 .footer__copyright {
