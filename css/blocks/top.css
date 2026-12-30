@@ -63,3 +63,56 @@
     gap: 5px;
     align-items: center;
 }
+
+.top__link:focus-visible{
+    color: #a65cf0;
+    outline: none;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 2px;
+}
+
+
+
+
+.top__link:hover {
+    color: #a65cf0;
+    outline: none;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 2px;
+}
+
+.top__link:active {
+    color: #7033ac;
+    outline: none;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 2px;
+}
+
+.top__link:focus-visible path {
+    stroke: white;
+}
+
+.top__link:focus-visible circle {
+    fill: #c998fb;
+}
+
+.top__link:hover path {
+    stroke: white;
+}
+
+.top__link:hover circle {
+    fill: #a65cf0;
+    stroke: #a65cf0;
+}
+
+.top__link:active path {
+    stroke: white;
+}
+
+.top__link:active circle {
+    fill:  #7033ac;
+    stroke: #7033ac;
+}
